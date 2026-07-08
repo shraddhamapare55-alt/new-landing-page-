@@ -1,0 +1,12 @@
+AppName Landing Page
+This is my responsive landing page project made using HTML and Tailwind CSS.
+
+Features:
+- Sticky navbar
+- Responsive hero section
+- Responsive feature cards
+- Footer section
+- Mobile and desktop support
+
+How to run:
+Open index.html in browser
